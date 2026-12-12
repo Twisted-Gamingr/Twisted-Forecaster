@@ -1,2 +1,0 @@
-The app is in "dist"
-Do not change "build\TwistedForecaster"
